@@ -7,7 +7,7 @@ function App() {
 
   return (
     <>
-      <h1>Welcome to Redux toolkit</h1>
+      <h1 className='w-full text-center text-3xl font-bold'>Welcome to Redux Toolkit Tutorial</h1>
       <AddTodo />
       <Todos />
     </>

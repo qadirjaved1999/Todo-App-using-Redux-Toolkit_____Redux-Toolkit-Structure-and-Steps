@@ -8,7 +8,7 @@ function Todos() {
 
   return (
     <>
-    <div>Todos</div>
+    <div className='w-full text-start text-2xl font-semibold'>All Todos</div>
     <ul className="list-none">
         {todos.map((todo) => (
           <li
